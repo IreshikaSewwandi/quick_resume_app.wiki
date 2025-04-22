@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 
-This document outlines the technical architecture, design choices, and development workflow for the Quick Resume App project. It is a cross-platform mobile application built using Flutter/Dart with cloud storage integration. The application is deployed to both mobile platforms and the web via GitHub Pages using a CI/CD pipeline.
+This document outlines the technical architecture, design choices, and development workflow for the Quick Resume App project. It is a cross-platform mobile application built using Next.js with cloud storage integration. The application is deployed to both mobile platforms and the web via GitHub Pages using a CI/CD pipeline.
 
 ## 🏗️ Architecture Overview
 
@@ -24,7 +24,7 @@ This document outlines the technical architecture, design choices, and developme
     <tbody>
       <tr>
         <td>Frontend </td>
-        <td>Flutter</td>
+        <td>Next.js</td>
       </tr>
       <tr>
         <td>State Management</td>
