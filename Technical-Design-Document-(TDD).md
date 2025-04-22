@@ -70,8 +70,8 @@ This document outlines the technical architecture, design choices, and developme
 
 ## 🛠️ Development Workflow
 
-* * Feature planning in GitHub Projects
-* * Branch creation for feature development
-* * Pull Request with code review requirements
-* * Automated testing in CI pipeline
-* * Deployment to development environment
+* Feature planning in GitHub Projects
+* Branch creation for feature development
+* Pull Request with code review requirements
+* Automated testing in CI pipeline
+* Deployment to development environment
