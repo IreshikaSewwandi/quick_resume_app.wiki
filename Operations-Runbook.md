@@ -2,10 +2,10 @@
 
 ## 📌 Overview
 
-This runbook provides step-by-step instructions for setting up, maintaining, debugging, and recovering the Quick Resume App Flutter application deployed via GitHub Pages and distributed as a mobile application.
+This runbook provides step-by-step instructions for setting up, maintaining, debugging, and recovering the Quick Resume App Next.js application deployed via GitHub Pages and distributed as a mobile application.
 
-* Project Type: Flutter-based Cross-platform App
-* Tech Stack: Flutter, Dart
+* Project Type: Next.js-based Cross-platform App
+* Tech Stack: Next.js
 * Storage: Cloud Storage & Local Cache
 * Deployment: GitHub Pages (Web) & App Stores (Mobile)
 * CI/CD: GitHub Actions
