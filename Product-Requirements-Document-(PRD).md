@@ -2,7 +2,7 @@
 
 ## 🧩 Overview
 
-The **Quick Resume App** is a Flutter-based mobile application that helps users create professional resumes quickly and efficiently. It provides customizable templates, intuitive data input, and multiple export options. The app leverages cloud storage for user data and templates, offering a seamless experience across devices.
+The **Quick Resume App** is a Next.js-based mobile application that helps users create professional resumes quickly and efficiently. It provides customizable templates, intuitive data input, and multiple export options. The app leverages cloud storage for user data and templates, offering a seamless experience across devices.
 
 ## 🎯 Goals
 
