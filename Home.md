@@ -51,6 +51,5 @@ You can try out the Quick Resume App live here:
 * ✅ Create and edit professional resumes
 * ✅ Choose from multiple customizable templates
 * ✅ Export resumes as PDF/DOCX
-* ✅ Store user data in cloud storage
 * ✅ Cross-platform functionality (mobile & web)
-* ✅ Blue-green deployment for zero downtime updates
+* ❌ No backend (No authentication or database)
