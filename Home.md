@@ -1,6 +1,4 @@
-# Welcome to the quick_resume_app wiki!
-
-🧾# Quick Resume App – GitHub Wiki
+# 🧾 Quick Resume App – GitHub Wiki
 
 Welcome to the Quick Resume App project Wiki. This application is a Flutter-based mobile app designed to help users create professional resumes quickly. It offers customizable templates, easy data input, and export options (PDF/DOCX). It was created to demonstrate:
 
@@ -11,7 +9,7 @@ Welcome to the Quick Resume App project Wiki. This application is a Flutter-base
 
 ***
 
-📚 ## Wiki Pages
+## 📚 Wiki Pages
 
 * 📌 [Product Requirements Document (PRD)](https://github.com/IreshikaSewwandi/quick_resume_app/wiki/_new#product-requirements-document)
 * 🧠 [Technical Design Document (TDD)](https://github.com/IreshikaSewwandi/quick_resume_app/wiki/_new#technical-design-document)
@@ -21,7 +19,7 @@ Welcome to the Quick Resume App project Wiki. This application is a Flutter-base
 
 ***
 
-🚀 Live Demo
+## 🚀 Live Demo
 
 You can try out the Quick Resume App live here: 
 🔗 [GitHub Pages Live Demo](https://ireshikasewwandi.github.io/quick_resume_app/)
@@ -30,7 +28,7 @@ You can try out the Quick Resume App live here:
 ***
 
 
-👨‍💻 Technologies Used
+## 👨‍💻 Technologies Used
 
 * Flutter/Dart
 * REST API
@@ -40,13 +38,13 @@ You can try out the Quick Resume App live here:
 
 ***
 
-🗂️ Project Repo
+## 🗂️ Project Repo
 
 🔗 [GitHub Repository](https://github.com/IreshikaSewwandi/quick_resume_app.git)
 
 ***
 
-🧩 Features
+## 🧩 Features
 
 * ✅ Create and edit professional resumes
 * ✅ Choose from multiple customizable templates
