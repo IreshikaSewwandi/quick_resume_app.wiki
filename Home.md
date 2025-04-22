@@ -7,7 +7,6 @@ Welcome to the Quick Resume App project Wiki. This application is a Flutter-base
 * CI/CD deployment to GitHub Pages
 * Cloud storage integration for user data
 
-***
 
 ## 📚 Wiki Pages
 
@@ -17,15 +16,12 @@ Welcome to the Quick Resume App project Wiki. This application is a Flutter-base
 * 🛠️ [Operations Runbook](https://github.com/IreshikaSewwandi/quick_resume_app/wiki/_new#operations-runbook)
 * 🔮 [Future Improvements](https://github.com/IreshikaSewwandi/quick_resume_app/wiki/_new#future-improvements)
 
-***
 
 ## 🚀 Live Demo
 
-You can try out the Quick Resume App live here: 
+You can try out the Quick Resume App live here:
+
 🔗 [GitHub Pages Live Demo](https://ireshikasewwandi.github.io/quick_resume_app/)
-
-
-***
 
 
 ## 👨‍💻 Technologies Used
@@ -36,13 +32,9 @@ You can try out the Quick Resume App live here:
 * GitHub Actions (CI/CD)
 * GitHub Pages (Hosting)
 
-***
-
 ## 🗂️ Project Repo
 
 🔗 [GitHub Repository](https://github.com/IreshikaSewwandi/quick_resume_app.git)
-
-***
 
 ## 🧩 Features
 
