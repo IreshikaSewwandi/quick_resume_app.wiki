@@ -13,7 +13,7 @@ Welcome to the Quick Resume App project Wiki. This application is a Flutter-base
 * 📌 [Product Requirements Document (PRD)](https://github.com/IreshikaSewwandi/quick_resume_app/wiki/Product-Requirements-Document-(PRD))
 * 🧠 [Technical Design Document (TDD)](https://github.com/IreshikaSewwandi/quick_resume_app/wiki/Technical-Design-Document-(TDD))
 * 🗺️ [System Architecture Overview](https://github.com/IreshikaSewwandi/quick_resume_app/wiki/System-Architecture-Overview)
-* 🛠️ [Operations Runbook](https://github.com/IreshikaSewwandi/quick_resume_app/wiki/_new#operations-runbook)
+* 🛠️ [Operations Runbook](https://github.com/IreshikaSewwandi/quick_resume_app/wiki/Operations-Runbook)
 * 🔮 [Future Improvements](https://github.com/IreshikaSewwandi/quick_resume_app/wiki/_new#future-improvements)
 
 
