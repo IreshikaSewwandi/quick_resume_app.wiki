@@ -11,7 +11,7 @@ The **Quick Resume App** is a Next.js-based mobile application that helps users 
 * Allow users to easily input and organize their professional information
 * Support exporting resumes in PDF and DOCX formats
 * Deploy the application using GitHub Pages with a robust CI/CD pipeline
-* Support both mobile and web platforms through Flutter
+* Support both mobile and web platforms through Next.js
 
 ## 👥 Target Audience
 
