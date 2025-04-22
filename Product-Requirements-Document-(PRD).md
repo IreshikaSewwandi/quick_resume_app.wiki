@@ -46,17 +46,52 @@ The **Quick Resume App** is a Flutter-based mobile application that helps users 
 
 ## ✅ Status
 
-Requirement
-
-* Flutter Framework Setup ---------- ✅ Complete
-* Template Gallery ---------- ✅ Complete
-* Resume Editor ---------- ✅ Complete
-* PDF/DOCX Export ---------- ✅ Complete
-* CI/CD Setup ---------- ✅ Complete
-* Deployment to GitHub Pages ---------- ✅ Complete
-* Multiple Resume Management ---------- ✅ Complete
-* Resume Analytics ---------- ❌ Planned for future
-* AI Content Suggestions ---------- ❌ Planned for future
+<table>
+    <thead>
+      <tr>
+        <th>Requirement</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Flutter Framework Setup </td>
+        <td>✅ Complete</td>
+      </tr>
+      <tr>
+        <td>Template Gallery</td>
+        <td>✅ Complete</td>
+      </tr>
+      <tr>
+        <td>Resume Editor</td>
+        <td>✅ Complete</td>
+      </tr>
+      <tr>
+        <td>PDF/DOCX Export</td>
+        <td>✅ Complete</td>
+      </tr>
+      <tr>
+        <td>CI/CD Setup</td>
+        <td>✅ Complete</td>
+      </tr>
+      <tr>
+        <td>Deployment to GitHub Pages</td>
+        <td>✅ Complete</td>
+      </tr>
+      <tr>
+        <td> Multiple Resume Management</td>
+        <td>✅ Complete</td>
+      </tr>
+<tr>
+        <td> Resume Analytics</td>
+        <td>❌ Planned for future</td>
+      </tr>
+<tr>
+        <td>AI Content Suggestions</td>
+        <td>❌ Planned for future</td>
+      </tr>
+    </tbody>
+  </table>
 
 ## 📊 Key Performance Indicators (KPIs)
 
