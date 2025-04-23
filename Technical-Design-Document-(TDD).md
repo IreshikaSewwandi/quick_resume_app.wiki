@@ -6,7 +6,7 @@ This document outlines the technical architecture, design choices, and developme
 
 ## 🏗️ Architecture Overview
 
-![image](https://github.com/user-attachments/assets/7bb111f9-e0d1-4ca8-ae21-895e9c588e3c)
+![image](https://github.com/user-attachments/assets/d3520ff5-e0b2-4467-995d-70433264870c)
 
 ## 📁 Folder Structure
 
